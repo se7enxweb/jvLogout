@@ -17,7 +17,8 @@ class jvlogoutInfo
     {
         return array(
             'Name'            => 'jvLogout',
-            'Version'         => '@@@VERSION@@@',
+            'Version'         => '1.1',
+            'Official status'         => 'Approved',
             'Copyright'       => 'Copyright © 2010 Jérôme Vieilledent',
             'License'         => 'GNU General Public License v2.0',
             'Info'            => '<a href="http://projects.ez.no/jvlogout" target="_blank">http://projects.ez.no/jvlogout</a>'
